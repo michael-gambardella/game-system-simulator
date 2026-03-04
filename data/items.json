@@ -1,0 +1,132 @@
+[
+    {
+      "id": "item_iron_ingot",
+      "name": "Iron Ingot",
+      "rarity": "common",
+      "item_level": 5,
+      "value_in_copper": 20,
+      "tags": ["material", "metal"]
+    },
+    {
+      "id": "item_iron_ore",
+      "name": "Iron Ore",
+      "rarity": "common",
+      "item_level": 4,
+      "value_in_copper": 8,
+      "tags": ["material", "ore"]
+    },
+    {
+      "id": "item_short_sword",
+      "name": "Short Sword",
+      "rarity": "common",
+      "item_level": 10,
+      "value_in_copper": 120,
+      "tags": ["weapon", "one-hand"]
+    },
+    {
+      "id": "item_elven_blade",
+      "name": "Elven Blade",
+      "rarity": "uncommon",
+      "item_level": 25,
+      "value_in_copper": 600,
+      "tags": ["weapon", "one-hand", "elven"]
+    },
+    {
+      "id": "item_mithril_ingot",
+      "name": "Mithril Ingot",
+      "rarity": "rare",
+      "item_level": 40,
+      "value_in_copper": 2000,
+      "tags": ["material", "metal", "rare-material"]
+    },
+    {
+      "id": "item_sting_replica",
+      "name": "Sting (Replica)",
+      "rarity": "legendary",
+      "item_level": 60,
+      "value_in_copper": 15000,
+      "is_bound_on_acquire": true,
+      "tags": ["weapon", "one-hand", "legendary", "hobbit"]
+    },
+    {
+      "id": "item_leather_scraps",
+      "name": "Leather Scraps",
+      "rarity": "common",
+      "item_level": 3,
+      "value_in_copper": 5,
+      "tags": ["material", "leather"]
+    },
+    {
+      "id": "item_shire_apple",
+      "name": "Shire Apple",
+      "rarity": "common",
+      "item_level": 1,
+      "value_in_copper": 3,
+      "tags": ["food", "fruit", "hobbit"]
+    },
+    {
+      "id": "item_hobbit_pie",
+      "name": "Hobbit Pie",
+      "rarity": "uncommon",
+      "item_level": 8,
+      "value_in_copper": 45,
+      "tags": ["food", "cooked", "hobbit"]
+    },
+    {
+      "id": "item_flour",
+      "name": "Flour",
+      "rarity": "common",
+      "item_level": 1,
+      "value_in_copper": 2,
+      "tags": ["material", "food"]
+    },
+    {
+      "id": "item_small_fish",
+      "name": "Small Fish",
+      "rarity": "common",
+      "item_level": 1,
+      "value_in_copper": 4,
+      "tags": ["fish", "hobby-reward"]
+    },
+    {
+      "id": "item_silver_scale_fish",
+      "name": "Silver-scale Fish",
+      "rarity": "uncommon",
+      "item_level": 5,
+      "value_in_copper": 30,
+      "tags": ["fish", "hobby-reward"]
+    },
+    {
+      "id": "item_ancient_hook",
+      "name": "Ancient Hook",
+      "rarity": "rare",
+      "item_level": 10,
+      "value_in_copper": 250,
+      "tags": ["fishing-tool", "hobby-reward", "rare"]
+    },
+    {
+      "id": "item_old_boot",
+      "name": "Old Boot",
+      "rarity": "common",
+      "item_level": 1,
+      "value_in_copper": 0,
+      "tags": ["junk", "hobby-reward", "flavor"]
+    },
+    {
+      "id": "item_athelas_herb",
+      "name": "Athelas",
+      "rarity": "uncommon",
+      "item_level": 12,
+      "value_in_copper": 80,
+      "tags": ["herb", "hobby-reward", "lore"]
+    },
+    {
+      "id": "item_mithril_ore",
+      "name": "Mithril Ore",
+      "rarity": "rare",
+      "item_level": 38,
+      "value_in_copper": 900,
+      "tags": ["material", "ore"]
+    }
+  ]
+  

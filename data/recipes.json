@@ -1,0 +1,102 @@
+[
+    {
+      "id": "recipe_iron_ingot_smelt",
+      "name": "Smelt Iron Ingot",
+      "profession": "metalsmith",
+      "tier": "apprentice",
+      "output_item_id": "item_iron_ingot",
+      "output_quantity": 2,
+      "ingredients": [
+        {"item_id": "item_iron_ore", "quantity": 3}
+      ],
+      "xp_reward": 8,
+      "craft_time_seconds": 5.0,
+      "critical_success_chance": 0.05,
+      "critical_output_bonus": 1,
+      "requires_facility": "forge"
+    },
+    {
+      "id": "recipe_short_sword",
+      "name": "Craft Short Sword",
+      "profession": "weaponsmith",
+      "tier": "apprentice",
+      "output_item_id": "item_short_sword",
+      "output_quantity": 1,
+      "ingredients": [
+        {"item_id": "item_iron_ingot", "quantity": 4},
+        {"item_id": "item_leather_scraps", "quantity": 1}
+      ],
+      "xp_reward": 20,
+      "craft_time_seconds": 12.0,
+      "critical_success_chance": 0.07,
+      "critical_output_bonus": 1,
+      "requires_facility": "forge"
+    },
+    {
+      "id": "recipe_elven_blade",
+      "name": "Forge Elven Blade",
+      "profession": "weaponsmith",
+      "tier": "journeyman",
+      "output_item_id": "item_elven_blade",
+      "output_quantity": 1,
+      "ingredients": [
+        {"item_id": "item_iron_ingot", "quantity": 8},
+        {"item_id": "item_leather_scraps", "quantity": 3}
+      ],
+      "xp_reward": 60,
+      "craft_time_seconds": 20.0,
+      "critical_success_chance": 0.1,
+      "critical_output_bonus": 1,
+      "requires_facility": "forge"
+    },
+    {
+      "id": "recipe_mithril_ingot_smelt",
+      "name": "Smelt Mithril Ingot",
+      "profession": "metalsmith",
+      "tier": "expert",
+      "output_item_id": "item_mithril_ingot",
+      "output_quantity": 1,
+      "ingredients": [
+        {"item_id": "item_mithril_ore", "quantity": 4}
+      ],
+      "xp_reward": 150,
+      "craft_time_seconds": 30.0,
+      "critical_success_chance": 0.08,
+      "critical_output_bonus": 1,
+      "requires_facility": "forge"
+    },
+    {
+      "id": "recipe_sting_replica",
+      "name": "Forge Sting (Replica)",
+      "profession": "weaponsmith",
+      "tier": "artisan",
+      "output_item_id": "item_sting_replica",
+      "output_quantity": 1,
+      "ingredients": [
+        {"item_id": "item_mithril_ingot", "quantity": 6},
+        {"item_id": "item_leather_scraps", "quantity": 5}
+      ],
+      "xp_reward": 500,
+      "craft_time_seconds": 60.0,
+      "critical_success_chance": 0.03,
+      "critical_output_bonus": 0,
+      "requires_facility": "master_forge"
+    },
+    {
+      "id": "recipe_hobbit_pie",
+      "name": "Bake Hobbit Pie",
+      "profession": "cook",
+      "tier": "apprentice",
+      "output_item_id": "item_hobbit_pie",
+      "output_quantity": 2,
+      "ingredients": [
+        {"item_id": "item_shire_apple", "quantity": 3},
+        {"item_id": "item_flour", "quantity": 2}
+      ],
+      "xp_reward": 15,
+      "craft_time_seconds": 8.0,
+      "critical_success_chance": 0.12,
+      "critical_output_bonus": 2,
+      "requires_facility": "oven"
+    }
+]  

@@ -1,0 +1,32 @@
+[
+    {
+      "profession": "weaponsmith",
+      "tiers": [
+        {"tier": "apprentice",  "xp_required": 0,    "unlocks_recipes": ["recipe_short_sword"]},
+        {"tier": "journeyman",  "xp_required": 500,  "unlocks_recipes": ["recipe_elven_blade"]},
+        {"tier": "expert",      "xp_required": 2000, "unlocks_recipes": []},
+        {"tier": "artisan",     "xp_required": 6000, "unlocks_recipes": ["recipe_sting_replica"]},
+        {"tier": "master",      "xp_required": 15000,"unlocks_recipes": []}
+      ]
+    },
+    {
+      "profession": "metalsmith",
+      "tiers": [
+        {"tier": "apprentice",  "xp_required": 0,    "unlocks_recipes": ["recipe_iron_ingot_smelt"]},
+        {"tier": "journeyman",  "xp_required": 400,  "unlocks_recipes": []},
+        {"tier": "expert",      "xp_required": 1800, "unlocks_recipes": ["recipe_mithril_ingot_smelt"]},
+        {"tier": "artisan",     "xp_required": 5000, "unlocks_recipes": []},
+        {"tier": "master",      "xp_required": 12000,"unlocks_recipes": []}
+      ]
+    },
+    {
+      "profession": "cook",
+      "tiers": [
+        {"tier": "apprentice",  "xp_required": 0,    "unlocks_recipes": ["recipe_hobbit_pie"]},
+        {"tier": "journeyman",  "xp_required": 300,  "unlocks_recipes": []},
+        {"tier": "expert",      "xp_required": 1200, "unlocks_recipes": []},
+        {"tier": "artisan",     "xp_required": 4000, "unlocks_recipes": []},
+        {"tier": "master",      "xp_required": 10000,"unlocks_recipes": []}
+      ]
+    }
+]
